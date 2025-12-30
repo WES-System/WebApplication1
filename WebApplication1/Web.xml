@@ -1,0 +1,1954 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Web</name>
+    </assembly>
+    <members>
+        <member name="T:Autho.JWT.Controllers.AlarmRemoveNoticeController">
+            <summary>
+            报警消除通知
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.AlarmTriggerNoticeController">
+            <summary>
+            报警触发通知
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.AllowlabelingCheckController">
+            <summary>
+            允许贴标检查
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.AttachedLabelingCompleteNoticeController">
+            <summary>
+            贴标完成通知
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ContrastScanCodeCheckController">
+            <summary>
+            对比扫码检查
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.FlipDirectionQueryController">
+            <summary>
+            翻转方向查询
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.FoolproofPositionQueryController">
+            <summary>
+            防呆位移查询
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.GetLabelingCompleteNoticeController">
+            <summary>
+            取标完成通知
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.GetModelingQueryController">
+            <summary>
+            获取模板位置查询
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.LabelingTrusteeShipNoticeController">
+            <summary>
+            贴标托管通知
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ModelingSizeQueryController">
+            <summary>
+            外箱尺寸查询
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.OuterCartonSizeQueryController">
+            <summary>
+            外箱尺寸查询
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.PackingCompleteNoticeController">
+            <summary>
+            装箱完成
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.PackingReadyCheckController">
+            <summary>
+            装箱准备检查
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.PackTokenApplicationController">
+            <summary>
+            打包令牌申请
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.PnConfirmationController">
+            <summary>
+            PN料号确认
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ProductArriveNoticeController">
+            <summary>
+            产品到位通知
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ProductDestructionNoticeController">
+            <summary>
+            产品销毁通知
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ProductFoolproofCheckController">
+            <summary>
+            产品防呆检查
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ProductLeaveNoticeController">
+            <summary>
+            产品离位通知
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ProductPackQueryController">
+            <summary>
+            产品装箱查询
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ProductPushCheckController">
+            <summary>
+            产品推动检查
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ProductTokenApplicationController">
+            <summary>
+            产品令牌申请
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.SealTheBoxCheckController">
+            <summary>
+            封箱判断检查
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.SfcsQueryController">
+            <summary>
+            获取建模标识查询
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.StackSamplingCheckController">
+            <summary>
+            码垛抽检检查
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ApplicationLabelingManualNoticeController">
+            <summary>
+            申请打印标签通知
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ApplicationLabelingNoticeController">
+            <summary>
+            申请打印标签通知
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.LightsPollingQueryController">
+            <summary>
+            亮灯挑料轮询
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.deleteUserData">
+            <summary>
+            Vue测试
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.getChartData">
+            <summary>
+            Vue测试
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.getCountData">
+            <summary>
+            Vue测试
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.getTableData">
+            <summary>
+            Vue测试
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.getUserData">
+            <summary>
+            Vue测试
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.PushShippingDataController">
+            <summary>
+            LMS推送打包集合信息
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ModelingInterfaceController">
+            <summary>
+            扫码获取当前信息
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ModelingSfcsQueryController">
+            <summary>
+            扫码获取当前信息
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.GetPackingListController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.GetMenuController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.PermissionEnum.SuperAdministrator">
+            <summary>
+            超级管理员
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.PermissionEnum.Administrator">
+            <summary>
+            管理员
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.PermissionEnum.Customer">
+            <summary>
+            用户
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.PermissionEnum.Visitors">
+            <summary>
+            访客
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.GetCurrentShelfController">
+            <summary>
+            防呆位移查询
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.GetCurrentShelfResponse">
+            <summary>
+            常规响应
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.GetCurrentShelfResponse.ShelvesPushCompletion">
+            <summary>
+            外箱挑料完成度
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.GetCurrentShelfResponse.Modeling">
+            <summary>
+            建模唯一标识
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.DataPreparationController">
+            <summary>
+            数据准备表_数据库控制
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.DataPreparationGreedController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.FeedingController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.Log4NetController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ModelingController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ModelingLableController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.OrderController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.PrintAndAttachController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ShelvesController">
+            <summary>
+            扫码获取当前信息
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.StationController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.UnitPackingController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.WorkflowTokenController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.MaterialEnum">
+            <summary>
+            物料枚举
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.MaterialEnum.Products">
+            <summary>
+            机台
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.MaterialEnum.Containers">
+            <summary>
+            打包箱
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.MaterialEnum.NotPacked">
+            <summary>
+            不打包
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.PackingEnum">
+            <summary>
+            打包枚举
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.PackingEnum.Packing">
+            <summary>
+            打包
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.PackingEnum.NotPacking">
+            <summary>
+            不打包
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.StationEnum">
+            <summary>
+            工站枚举
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.StationEnum.Default">
+            <summary>
+            默认
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.StationEnum.Line">
+            <summary>
+            线体
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.StationEnum.Label">
+            <summary>
+            贴标机
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.StationEnum.Sealing">
+            <summary>
+            封箱机
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.StationEnum.Packing">
+            <summary>
+            装箱机
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.StationEnum.Belt">
+            <summary>
+            装箱机
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.CheckPointEnum">
+            <summary>
+            关卡枚举
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.CheckPointEnum.Default">
+            <summary>
+            无关卡
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.CheckPointEnum.Order">
+            <summary>
+            顺序关卡
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.CheckPointEnum.Unit">
+            <summary>
+            单元关卡
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.CheckPointEnum.Label">
+            <summary>
+            标签关卡
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.CheckPointEnum.PakingList">
+            <summary>
+            标签关卡
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.CheckPointEnum.TrusteeShip">
+            <summary>
+            托管关卡
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.CompletionEnum">
+            <summary>
+            完成度
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.CompletionEnum.Unhandled">
+            <summary>
+            未开始
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.CompletionEnum.Processing">
+            <summary>
+            进行中
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.CompletionEnum.Completed">
+            <summary>
+            处理完成
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.CompletionEnum.Cancel">
+            <summary>
+            处理完成
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.CompletionEnum.Error">
+            <summary>
+            错误
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.RuntimeEnum">
+            <summary>
+            运行枚举
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.RuntimeEnum.Running">
+            <summary>
+            正常运行
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.RuntimeEnum.Error">
+            <summary>
+            错误警告
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ResultEnum">
+            <summary>
+            结果枚举
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.ResultEnum.Error">
+            <summary>
+            错误警告
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.ResultEnum.Yes">
+            <summary>
+            结果允许
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.ResultEnum.No">
+            <summary>
+            结果反对
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.ResultEnum.Wait">
+            <summary>
+            等待重发
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.PackingListEnum.PackingList">
+            <summary>
+            错误警告
+            </summary>
+        </member>
+        <member name="F:Autho.JWT.Controllers.PackingListEnum.POD">
+            <summary>
+            结果允许
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.DataPreparationTable">
+            <summary>
+            数据准备表
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.ShipID">
+            <summary>
+            出货单号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.DN">
+            <summary>
+            出货号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.Modeling">
+            <summary>
+            建模标识
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.BoxPN">
+            <summary>
+            箱体料号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.SNList">
+            <summary>
+            产品序列号数组
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.FireLabel">
+            <summary>
+            产品序列号数组
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.ShippingMark">
+            <summary>
+            ShipingMarck标签判断
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.The9SLable">
+            <summary>
+            9SLable标签判断
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.ShippingLabe">
+            <summary>
+            ShippingLabe标签判断
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.MaterialType">
+            <summary>
+            物料类型
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.PackingListCompletion">
+            <summary>
+            PackingList完成度
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.PODCompletion">
+            <summary>
+            POD完成度
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.FeedingTableList">
+            <summary>
+            子表：投料表
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.DataPreparationTable.UnitPackingTableList">
+            <summary>
+            子表：单元打包表
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.FeedingTable">
+            <summary>
+            投料表
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.FeedingTable.SN">
+            <summary>
+            产品序列号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.FeedingTable.ShipID">
+            <summary>
+            出货单号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.FeedingTable.Completion">
+            <summary>
+            完成度
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.Log4NetTable">
+            <summary>
+            日志记录
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.Log4NetTable.Interface">
+            <summary>
+            方法名
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.Log4NetTable.Method">
+            <summary>
+            行为
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.Log4NetTable.Path">
+            <summary>
+            路径
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.Log4NetTable.Request">
+            <summary>
+            请求
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.Log4NetTable.Response">
+            <summary>
+            答复
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.Log4NetTable.Time">
+            <summary>
+            耗时
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.Log4NetTable.StatusCode">
+            <summary>
+            耗时
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ModelingLableTable">
+            <summary>
+            建模标签表
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingLableTable.Name">
+            <summary>
+            标签名称
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingLableTable.Rotation">
+            <summary>
+            标签角度
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingLableTable.ModelingX">
+            <summary>
+            标签X
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingLableTable.ModelingY">
+            <summary>
+            标签Y
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingLableTable.PointX">
+            <summary>
+            点位X
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingLableTable.PointY">
+            <summary>
+            点位Y
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ModelingTable">
+            <summary>
+            建模表
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingTable.Modeling">
+            <summary>
+            模板标识
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingTable.FireLabel">
+            <summary>
+            防火标签判断
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingTable.PositiveRotation">
+            <summary>
+            正向旋转判断
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingTable.ShippingMark">
+            <summary>
+            ShipingMarck标签判断
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingTable.The9SLable">
+            <summary>
+            9SLable标签判断
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingTable.ShippingLabe">
+            <summary>
+            ShippingLabe标签判断
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingTable.ModelingLength">
+            <summary>
+            模板长度
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingTable.ModelingWidth">
+            <summary>
+            模板宽度
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ModelingTable.ModelingHeight">
+            <summary>
+            模板高度
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.OrderTable">
+            <summary>
+            顺序表
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.OrderTable.ShipID">
+            <summary>
+            出货单号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.OrderTable.PackingType">
+            <summary>
+            打包类型
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.OrderTable.Modeling">
+            <summary>
+            建模唯一标识
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.OrderTable.ShelvesPushCompletion">
+            <summary>
+            外箱挑料完成度
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.OrderTable.OrderCompletion">
+            <summary>
+            顺序完成度
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.OrderTable.PrintAndAttachTableList">
+            <summary>
+            子表：投料表
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.PrintAndAttachTable">
+            <summary>
+            打印贴标表
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PrintAndAttachTable.ShipID">
+            <summary>
+            出货单号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PrintAndAttachTable.StationID">
+            <summary>
+            工站名称
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PrintAndAttachTable.DN">
+            <summary>
+            工站名称
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PrintAndAttachTable.LabelType">
+            <summary>
+            打印标记
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PrintAndAttachTable.PrintCompletion">
+            <summary>
+            打印完成度
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PrintAndAttachTable.AttachCompletion">
+            <summary>
+            贴标完成度
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.ShelvesTable">
+            <summary>
+            外箱架位表
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ShelvesTable.Shelfs">
+            <summary>
+            架位
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.ShelvesTable.Value">
+            <summary>
+            料号
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.StationTable">
+            <summary>
+            工站表
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.StationTable.StationID">
+            <summary>
+            工站名称
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.StationTable.Logo">
+            <summary>
+            工站标签
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.StationTable.Name">
+            <summary>
+            工站别称
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.StationTable.WorkflowType">
+            <summary>
+            工站类型
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.StationTable.WorkflowTokens">
+            <summary>
+            工作令牌
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.StationTable.LabelMessage">
+            <summary>
+            标签信息
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.StationTable.ScheduledToGoTokens">
+            <summary>
+            预期令牌
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.StationTable.CheckPoint">
+            <summary>
+            关卡类型
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.StationTable.TrusteeShip">
+            <summary>
+            托管引导
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.StationTable.RunStation">
+            <summary>
+            运行状态
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.StationTable.LabelType">
+            <summary>
+            打印机标记
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.UnitPackingTable">
+            <summary>
+            单元打包表
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.UnitPackingTable.SN">
+            <summary>
+            产品序列号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.UnitPackingTable.ShipID">
+            <summary>
+            出货单号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.UnitPackingTable.UnitCompletion">
+            <summary>
+            单元完成度
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.UnitPackingTable.ParentId">
+            <summary>
+            父表标记：父表关联
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.UnitPackingTable.Parent">
+            <summary>
+            父表标记：父表对象
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.WorkflowTokenTable">
+            <summary>
+            工作令牌表
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.WorkflowTokenTable.WorkflowToken">
+            <summary>
+            工作令牌
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.WorkflowTokenTable.MaterialType">
+            <summary>
+            物料类型
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.WorkflowTokenTable.MaterialMessage">
+            <summary>
+            物料信息
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.WorkflowTokenTable.ShipID">
+            <summary>
+            出货单号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.WorkflowTokenTable.Modeling">
+            <summary>
+            建模标识
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.WorkflowTokenTable.Sampling">
+            <summary>
+            抽检判断
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.GeneralRequest">
+            <summary>
+            常规请求
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.GeneralRequest.Interviewer">
+            <summary>
+            访问者
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.GeneralRequest.WireTokens">
+            <summary>
+            工作令牌
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.GeneralRequestBase">
+            <summary>
+            常规请求基础
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.GeneralRequestBase.MessageID">
+            <summary>
+            通讯流水号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.GeneralRequestBase.Message">
+            <summary>
+            请求附带消息
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.GeneralRequestBase.ReSend">
+            <summary>
+            重发标识
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.GeneralResponse">
+            <summary>
+            常规响应
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.GeneralResponse.Interviewer">
+            <summary>
+            访问者
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.GeneralResponse.WireTokens">
+            <summary>
+            工作令牌
+            </summary>
+        </member>
+        <member name="T:Autho.JWT.Controllers.GeneralResponseBase">
+            <summary>
+            常规响应基础
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.GeneralResponseBase.MessageID">
+            <summary>
+            通讯流水号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.GeneralResponseBase.Message">
+            <summary>
+            响应附带信息
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.GeneralResponseBase.Result">
+            <summary>
+            响应结果
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PushShippingDataLmsRequest.DN">
+            <summary>
+            出货单
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PushShippingDataLmsRequest.SNList">
+            <summary>
+            SN集合
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PushShippingDataLmsRequest.OverPackFlag">
+            <summary>
+            装箱标识
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PushShippingDataLmsRequest.OverPackPN">
+            <summary>
+            外箱料号
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PushShippingDataLmsRequest.PackingListFlag">
+            <summary>
+            打包单据标识
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PushShippingDataLmsRequest.PODFlag">
+            <summary>
+            POD标识
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PushShippingDataLmsRequest.Forwarder">
+            <summary>
+            特殊标记
+            </summary>
+        </member>
+        <member name="P:Autho.JWT.Controllers.PushShippingDataLmsRequest.Lily9SFlag">
+            <summary>
+            特殊标记
+            </summary>
+        </member>
+        <member name="T:FreeSqlHostingUtils.AsyncTaskQueue">
+            <summary>
+            异步任务队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.AsyncTaskQueue.Logger">
+            <summary>
+            私有属性：当前Log
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.AsyncTaskQueue.IsDisposed">
+            <summary>
+            私有属性：维系线程循环的信号灯
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.AsyncTaskQueue.LocalQueue">
+            <summary>
+            私有属性：可等待的任务的队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.AsyncTaskQueue.LocalThread">
+            <summary>
+            私有属性：内部运行队列线程
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.AsyncTaskQueue.LocalAutoResetEvent">
+            <summary>
+            私有属性：自动复位事件
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AsyncTaskQueue.#ctor">
+            <summary>
+            构造函数:异步任务队列
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AsyncTaskQueue.InternalRuning">
+            <summary>
+            内部运行方法
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.AsyncTaskQueue.UseSingleThread">
+            <summary>
+            是否使用单线程完成任务.
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.AsyncTaskQueue.AutoCancelPreviousTask">
+            <summary>
+            自动取消以前的任务。
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AsyncTaskQueue.Run(System.Action)">
+            <summary>
+            执行任务
+            </summary>
+            <param name="action"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AsyncTaskQueue.Run``1(System.Func{``0})">
+            <summary>
+            执行任务
+            </summary>
+            <typeparam name="TResult"></typeparam>
+            <param name="function"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AsyncTaskQueue.Dispose">
+            <summary>
+            释放内存
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AsyncTaskQueue.Dispose(System.Boolean)">
+            <summary>
+            避免多次的释放执行
+            </summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AsyncTaskQueue.Finalize">
+            <summary>
+            析构函数：异步任务队列
+            </summary>
+        </member>
+        <member name="T:FreeSqlHostingUtils.AwaitableTask">
+            <summary>
+            可等待的任务
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask.#ctor(System.Threading.Tasks.Task)">
+            <summary>
+            初始化可等待的任务。
+            </summary>
+            <param name="task"></param>
+        </member>
+        <member name="P:FreeSqlHostingUtils.AwaitableTask.TaskId">
+            <summary>
+            任务的Id
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.AwaitableTask.IsCancel">
+            <summary>
+            任务是否取消
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask.Start">
+            <summary>
+            开始任务
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask.RunSynchronously">
+            <summary>
+            同步执行开始任务
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask.Cancel">
+            <summary>
+            取消任务
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask.GetAwaiter">
+            <summary>
+            获取任务等待器
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:FreeSqlHostingUtils.AwaitableTask.TaskAwaiter">
+            <summary>
+            提供等待异步任务完成的对象
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask.TaskAwaiter.#ctor(FreeSqlHostingUtils.AwaitableTask)">
+            <summary>
+            任务等待器
+            </summary>
+            <param name="awaitableTask"></param>
+        </member>
+        <member name="P:FreeSqlHostingUtils.AwaitableTask.TaskAwaiter.IsCompleted">
+            <summary>
+            任务是否完成.
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask.TaskAwaiter.OnCompleted(System.Action)">
+            <inheritdoc />
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask.TaskAwaiter.GetResult">
+            <summary>
+            获取任务结果
+            </summary>
+        </member>
+        <member name="T:FreeSqlHostingUtils.AwaitableTask`1">
+            <summary>
+            可等待的任务
+            </summary>
+            <typeparam name="TResult"></typeparam>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask`1.#ctor(System.Threading.Tasks.Task{`0})">
+            <summary>
+            初始化可等待的任务
+            </summary>
+            <param name="task">需要执行的任务</param>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask`1.GetAwaiter">
+            <summary>
+            获取任务等待器
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:FreeSqlHostingUtils.AwaitableTask`1.TaskAwaiter">
+            <summary>
+            任务等待器
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask`1.TaskAwaiter.#ctor(FreeSqlHostingUtils.AwaitableTask{`0})">
+            <summary>
+            初始化任务等待器
+            </summary>
+            <param name="awaitableTask"></param>
+        </member>
+        <member name="P:FreeSqlHostingUtils.AwaitableTask`1.TaskAwaiter.IsCompleted">
+            <summary>
+            任务是否已完成。
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask`1.TaskAwaiter.OnCompleted(System.Action)">
+            <summary>
+            计划实例完成时调用的延续操作
+            </summary>
+            <param name="continuation"></param>
+        </member>
+        <member name="M:FreeSqlHostingUtils.AwaitableTask`1.TaskAwaiter.GetResult">
+            <summary>
+            获取任务结果。
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:FreeSqlHostingUtils.FreeSqlControl">
+            <summary>
+            FreeSQL控制托管类
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.#ctor">
+            <summary>
+            构造函数：FreeSQL控制托管类
+            </summary>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.SingleInstance">
+            <summary>
+            字段：FreeSQL控制托管类的单例
+            </summary>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.LockGetInstance">
+            <summary>
+            字段锁：获取"FreeSQL控制托管类"单例的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GetInstance">
+            <summary>
+            公共方法：获取"FreeSQL控制托管类"的单例
+            </summary>
+            <returns>"FreeSQL控制托管类"的单例实体</returns>
+        </member>
+        <!-- Badly formed XML comment ignored for member "F:FreeSqlHostingUtils.FreeSqlControl.InstanceFreeSQL" -->
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.LockConfigureConnect">
+            <summary>
+            字段锁：操作{"数据库连接"}的单例锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.ConfigureConnect">
+            <summary>
+            私有方法：操作{"数据库连接"}
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.InstanceFreeSQL_Aop_CurdAfter(System.Object,FreeSql.Aop.CurdAfterEventArgs)">
+            <summary>
+            私有静态方法：审计"增删改查"，主审"运行超时"
+            </summary>
+            <param name="sender">审计对象实体</param>
+            <param name="e">审计对象的参数</param>
+        </member>
+        <member name="E:FreeSqlHostingUtils.FreeSqlControl.OnOvertimeEvent">
+            <summary>
+            全局事件：推送"数据处理超时"事件的声明
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.SelectAsync``1(System.Int32,System.Int32,System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})">
+            <summary>
+            查询，动态，父表1子表0
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.SelectDescAsync``1(System.Int32,System.Int32,System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})">
+            <summary>
+            查询，动态，父表1子表0
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.SelectCountAsync``1(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})">
+            <summary>
+            查询，动态，父表1子表0
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.SelectAsync``1(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})">
+            <summary>
+            查询，动态，父表1子表0
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.SelectAsync``2(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``1}}})">
+            <summary>
+            查询，动态，父表1子表1
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.Select_Async_Assignment``2(FreeSqlHostingUtils.AsyncTaskQueue,System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``1}}})">
+            <summary>
+            
+            </summary>
+            <typeparam name="T_object"></typeparam>
+            <typeparam name="TProperty_1"></typeparam>
+            <param name="taskQueue"></param>
+            <param name="t_Expression"></param>
+            <param name="t_Expression_1"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.SelectAsync``3(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``1}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``2}}})">
+            <summary>
+            查询，动态，父表1子表1
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.SelectAsync``4(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``1}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``2}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``3}}})">
+            <summary>
+            查询，动态，父表1子表1
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.SelectAsync``5(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``1}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``2}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``3}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``4}}})">
+            <summary>
+            查询，动态，父表1子表1
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.SelectAsync``6(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``1}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``2}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``3}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``4}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``5}}})">
+            <summary>
+            查询，动态，父表1子表1
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.Select``1(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})">
+            <summary>
+            查询，静态，父表1子表4
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <returns>查询结果，父表1子表4</returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.Select``2(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``1}}})">
+            <summary>
+            查询，静态，父表1子表4
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <typeparam name="TProperty_1">子表类型1</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <param name="t_Expression_1">子表限制条件1</param>
+            <returns>查询结果，父表1子表4</returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.Select``3(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``1}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``2}}})">
+            <summary>
+            查询，静态，父表1子表4
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <typeparam name="TProperty_1">子表类型1</typeparam>
+            <typeparam name="TProperty_2">子表类型2</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <param name="t_Expression_1">子表限制条件1</param>
+            <param name="t_Expression_2">子表限制条件2</param>
+            <returns>查询结果，父表1子表4</returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.Select``4(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``1}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``2}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``3}}})">
+            <summary>
+            查询，静态，父表1子表4
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <typeparam name="TProperty_1">子表类型1</typeparam>
+            <typeparam name="TProperty_2">子表类型2</typeparam>
+            <typeparam name="TProperty_3">子表类型3</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <param name="t_Expression_1">子表限制条件1</param>
+            <param name="t_Expression_2">子表限制条件2</param>
+            <param name="t_Expression_3">子表限制条件3</param>
+            <returns>查询结果，父表1子表4</returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.Select``5(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``1}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``2}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``3}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``4}}})">
+            <summary>
+            查询，静态，父表1子表4
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <typeparam name="TProperty_1">子表类型1</typeparam>
+            <typeparam name="TProperty_2">子表类型2</typeparam>
+            <typeparam name="TProperty_3">子表类型3</typeparam>
+            <typeparam name="TProperty_4">子表类型4</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <param name="t_Expression_1">子表限制条件1</param>
+            <param name="t_Expression_2">子表限制条件2</param>
+            <param name="t_Expression_3">子表限制条件3</param>
+            <param name="t_Expression_4">子表限制条件4</param>
+            <returns>查询结果，父表1子表4</returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.Select``6(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``1}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``2}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``3}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``4}}},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.IEnumerable{``5}}})">
+            <summary>
+            查询，静态，父表1子表5
+            </summary>
+            <typeparam name="T_object">父表类型</typeparam>
+            <typeparam name="TProperty_1">子表类型1</typeparam>
+            <typeparam name="TProperty_2">子表类型2</typeparam>
+            <typeparam name="TProperty_3">子表类型3</typeparam>
+            <typeparam name="TProperty_4">子表类型4</typeparam>
+            <typeparam name="TProperty_5">子表类型5</typeparam>
+            <param name="t_Expression">父表限制条件</param>
+            <param name="t_Expression_1">子表限制条件1</param>
+            <param name="t_Expression_2">子表限制条件2</param>
+            <param name="t_Expression_3">子表限制条件3</param>
+            <param name="t_Expression_4">子表限制条件4</param>
+            <param name="t_Expression_5">子表限制条件5</param>
+            <returns>查询结果，父表1子表5</returns>
+        </member>
+        <member name="T:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1">
+            <summary>
+            嵌套，泛型事件的类
+            </summary>
+            <typeparam name="T_object">泛型的类型</typeparam>
+        </member>
+        <member name="E:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.OnPusherChangeEvent">
+            <summary>
+            泛型声明：泛型{"数据更新"}事件
+            </summary>
+        </member>
+        <member name="E:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.OnDebugPushEvent">
+            <summary>
+            泛型声明：推送泛型{"调试"}事件
+            </summary>
+        </member>
+        <member name="E:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.OnInfoPushEvent">
+            <summary>
+            泛型声明：推送泛型{"消息"}事件
+            </summary>
+        </member>
+        <member name="E:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.OnErrorPushEvent">
+            <summary>
+            泛型声明：推送泛型{"错误"}事件
+            </summary>
+        </member>
+        <member name="E:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.OnWarnPushEvent">
+            <summary>
+            泛型声明：推送泛型{"警告"}事件
+            </summary>
+        </member>
+        <member name="E:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.OnFatalPushEvent">
+            <summary>
+            泛型声明：推送泛型{"失败"}事件
+            </summary>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockPusherChange">
+            <summary>
+            字段锁：PusherChange，推送泛型{"数据更新"}事件，监听数据，推送更新，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.PusherChange(`0)">
+            <summary>
+            内部方法：PusherChange，推送泛型{"数据更新"}事件，监听数据，推送更新
+            </summary>
+            <param name="t_object">{"数据更新"}的实体</param>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockDebugText">
+            <summary>
+            字段锁：Debug，推送泛型{"调试"}事件，文本操作，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.Debug(System.String)">
+            <summary>
+            内部方法：Debug，推送泛型{"调试"}事件，文本操作
+            </summary>
+            <param name="message">{"调试"}的本体</param>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockDebugSingle">
+            <summary>
+            字段锁：Debug，推送泛型{"调试"}事件，单体操作，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.Debug(System.String,`0)">
+            <summary>
+            内部方法：Debug，推送泛型{"调试"}事件，单体操作
+            </summary>
+            <param name="message">{"调试"}的本体</param>
+            <param name="t_Object">{"调试"}的实体</param>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockDebugIEnumerable">
+            <summary>
+            字段锁：Debug，推送泛型{"调试"}事件，集合操作，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.Debug(System.String,System.Collections.Generic.List{`0})">
+            <summary>
+            内部方法：Debug，推送泛型{"调试"}事件，集合操作
+            </summary>
+            <param name="message">{"调试"}的本体</param>
+            <param name="t_ObjectList">{"调试"}的实体</param>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockInfoText">
+            <summary>
+            字段锁：Info，推送泛型{"消息"}事件，文本操作，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.Info(System.String)">
+            <summary>
+            内部方法：Info，推送泛型{"消息"}事件，文本操作
+            </summary>
+            <param name="message">{"消息"}的本体</param>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockInfoSingle">
+            <summary>
+            字段锁：Info，推送泛型{"消息"}事件，单体操作，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.Info(System.String,`0)">
+            <summary>
+            内部方法：Info，推送泛型{"消息"}事件，单体操作
+            </summary>
+            <param name="message">{"消息"}的本体</param>
+            <param name="t_Object">{"消息"}的实体</param>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockInfoIEnumerable">
+            <summary>
+            字段锁：Info，推送泛型{"消息"}事件，集合操作，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.Info(System.String,System.Collections.Generic.List{`0})">
+            <summary>
+            内部方法：Info，推送泛型{"消息"}事件，集合操作
+            </summary>
+            <param name="message">{"消息"}的本体</param>
+            <param name="t_ObjectList">{"消息"}的实体</param>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockWarnText">
+            <summary>
+            字段锁：Warn，推送泛型{"警告"}事件，文本操作，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.Warn(System.String,System.Exception)">
+            <summary>
+            内部方法：Warn，推送泛型{"警告"}事件，文本操作
+            </summary>
+            <param name="message">{"警告"}的内容</param>
+            <param name="exception">{"警告"}的实体</param>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockWarnSingle">
+            <summary>
+            字段锁：Warn，推送泛型{"警告"}事件，单体操作，单体操作，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.Warn(System.String,System.Exception,`0)">
+            <summary>
+            内部方法：Warn，推送泛型{"警告"}事件，单体操作
+            </summary>
+            <param name="message">{"警告"}的内容</param>
+            <param name="exception">{"警告"}的实体</param>
+            <param name="t_Object">{"警告"}的实体</param>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockWarnIEnumerable">
+            <summary>
+            字段锁：Warn，推送泛型{"警告"}事件，集合操作，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.Warn(System.String,System.Exception,System.Collections.Generic.List{`0})">
+            <summary>
+            内部方法：Warn，推送泛型{"警告"}事件，集合操作
+            </summary>
+            <param name="message">{"警告"}的本体</param>
+            <param name="exception">{"警告"}的内容</param>
+            <param name="t_ObjectList">{"警告"}的实体</param>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockErrorText">
+            <summary>
+            字段锁：Error，推送泛型{"错误"}事件，文本操作，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.Error(System.String,System.Exception)">
+            <summary>
+            内部方法：Error，推送泛型{"错误"}事件，文本操作
+            </summary>
+            <param name="message">{"错误"}的本体</param>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockErrorSingle">
+            <summary>
+            字段锁：Error，推送泛型{"错误"}事件，单体操作，单体操作，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.Error(System.String,System.Exception,`0)">
+            <summary>
+            内部方法：Error，推送泛型{"错误"}事件，单体操作
+            </summary>
+            <param name="message">{"错误"}的本体</param>
+            <param name="exception">{"错误"}的内容</param>
+            <param name="t_Object">{"错误"}的实体</param>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.LockErrorIEnumerable">
+            <summary>
+            字段锁：Error，推送泛型{"错误"}事件，集合操作，操作的锁
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlControl.GenericsLogEvent`1.Error(System.String,System.Exception,System.Collections.Generic.List{`0})">
+            <summary>
+            内部方法：Error，推送泛型{"错误"}事件，集合操作
+            </summary>
+            <param name="message">{"错误"}的本体</param>
+            <param name="exception">{"错误"}的内容</param>
+            <param name="t_ObjectList">{"错误"}的实体</param>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlDatabaseToLog4netXmlString.Seriaize``1(``0)">
+            <summary>
+            将对象序列化
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlDatabaseToLog4netXmlString.ReadFromXML``1(System.String)">
+            <summary>
+            实体类反序列化
+            </summary>
+            <param name="xml"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FreeSqlHostingUtils.FreeSqlDateArgsBase">
+            <summary>
+            数据库表单：父表
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.FreeSqlDateArgsBase.Id">
+            <summary>
+            属性：主键
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.FreeSqlDateArgsBase.Version">
+            <summary>
+            属性：乐观锁
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.FreeSqlDateArgsBase.CreateTime">
+            <summary>
+            属性：创建时间
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.FreeSqlDateArgsBase.UpdateTime">
+            <summary>
+            属性：更新时间
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.FreeSqlDateArgsBase.State">
+            <summary>
+            枚举：状态
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.FreeSqlDateArgsBase.Error">
+            <summary>
+            忽略：错误信息
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.FreeSqlDateArgsBase.Result">
+            <summary>
+            忽略：执行结果
+            </summary>
+        </member>
+        <member name="T:FreeSqlHostingUtils.StateEnum">
+            <summary>
+            枚举：数据库状态
+            </summary>
+        </member>
+        <member name="F:FreeSqlHostingUtils.StateEnum.Ready">
+            <summary>
+            可用
+            </summary>
+        </member>
+        <member name="F:FreeSqlHostingUtils.StateEnum.Busy">
+            <summary>
+            占用
+            </summary>
+        </member>
+        <member name="F:FreeSqlHostingUtils.StateEnum.Used">
+            <summary>
+            使用中
+            </summary>
+        </member>
+        <member name="F:FreeSqlHostingUtils.StateEnum.Exception">
+            <summary>
+            异常
+            </summary>
+        </member>
+        <member name="F:FreeSqlHostingUtils.StateEnum.Abandon">
+            <summary>
+            舍弃
+            </summary>
+        </member>
+        <member name="F:FreeSqlHostingUtils.StateEnum.Destroyed">
+            <summary>
+            销毁
+            </summary>
+        </member>
+        <member name="T:FreeSqlHostingUtils.FreeSqlDateResultEnum">
+            <summary>
+            枚举：数据库执行结果
+            </summary>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlDateResultEnum.OK">
+            <summary>
+            执行成功
+            </summary>
+        </member>
+        <member name="F:FreeSqlHostingUtils.FreeSqlDateResultEnum.NG">
+            <summary>
+            执行失败
+            </summary>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlDateConfiguration.SerializeToXml``1(System.String,``0)">
+            <summary>
+            XML序列化某一类型到指定的文件
+            </summary>
+            <param name="filePath"></param>
+            <param name="obj"></param>
+            <param name="type"></param>
+        </member>
+        <member name="M:FreeSqlHostingUtils.FreeSqlDateConfiguration.DeserializeFromXml``1(System.String)">
+            <summary>
+            从某一XML文件反序列化到某一类型
+            </summary>
+            <param name="filePath">待反序列化的XML文件名称</param>
+            <param name="type">反序列化出的</param>
+            <returns></returns>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.PusherChange_TaskQueue">
+            <summary>
+            任务队列：PusherChange_TaskQueue，推送器{"数据更新"}，常规操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Debug_TaskQueue_Text">
+            <summary>
+            任务队列：Debug_TaskQueue_Text，推送器{"调试"}，文本操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Debug_TaskQueue_Single">
+            <summary>
+            任务队列：Debug_TaskQueue_Single，推送器{"调试"}，单体操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Debug_TaskQueue_IEnumerable">
+            <summary>
+            任务队列：Debug_TaskQueue_IEnumerable，推送器{"调试"}，集合操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Info_TaskQueue_Text">
+            <summary>
+            任务队列：Info_TaskQueue_Text，推送器{"消息"}，文本操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Info_TaskQueue_Single">
+            <summary>
+            任务队列：Info_TaskQueue_Single，推送器{"消息"}，单体操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Info_TaskQueue_IEnumerable">
+            <summary>
+            任务队列：Info_TaskQueue_IEnumerable，推送器{"消息"}，集合操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Warn_TaskQueue_Text">
+            <summary>
+            任务队列：Warn_TaskQueue_Text，推送器{"警告"}，文本操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Warn_TaskQueue_Single">
+            <summary>
+            任务队列：Warn_TaskQueue_Single，推送器{"警告"}，单体操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Warn_TaskQueue_IEnumerable">
+            <summary>
+            任务队列：Warn_TaskQueue_IEnumerable，推送器{"警告"}，集合操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Error_TaskQueue_Text">
+            <summary>
+            任务队列：Error_TaskQueue_Text，推送器{"错误"}，文本操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Error_TaskQueue_Single">
+            <summary>
+            任务队列：Error_TaskQueue_Single，推送器{"错误"}，单体操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Error_TaskQueue_IEnumerable">
+            <summary>
+            任务队列：Error_TaskQueue_IEnumerable，推送器{"错误"}，集合操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Listener_Add_TaskQueue">
+            <summary>
+            任务队列：Listener_Add_TaskQueue，监听器{"添加"}，常规操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Listener_Delete_TaskQueue">
+            <summary>
+            任务队列：Listener_Delete_TaskQueue，监听器{"删除"}，常规操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Listener_Clear_TaskQueue">
+            <summary>
+            任务队列：Listener_Clear_TaskQueue，监听器{"清空"}，常规操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Insert_TaskQueue_Single_First">
+            <summary>
+            任务队列：Insert_TaskQueue_Single_First，操作器{"新增"}，单体操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Insert_TaskQueue_Single_Second">
+            <summary>
+            任务队列：Insert_TaskQueue_Single_Second，操作器{"新增"}，单体操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Insert_TaskQueue_IEnumerable_First">
+            <summary>
+            任务队列：Insert_TaskQueue_IEnumerable_First，操作器{"新增"}，集合操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Insert_TaskQueue_IEnumerable_Second">
+            <summary>
+            任务队列：Insert_TaskQueue_IEnumerable_Second，操作器{"新增"}，集合操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Delete_TaskQueue_Single_First">
+            <summary>
+            任务队列：Delete_TaskQueue_Single_First，操作器{"删除"}，单体操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Delete_TaskQueue_Single_Second">
+            <summary>
+            任务队列：Delete_TaskQueue_Single_Second，操作器{"删除"}，单体操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Delete_TaskQueue_IEnumerable_First">
+            <summary>
+            任务队列：Delete_TaskQueue_IEnumerable_First，操作器{"删除"}，集合操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Delete_TaskQueue_IEnumerable_Second">
+            <summary>
+            任务队列：Delete_TaskQueue_IEnumerable_Second，操作器{"删除"}，集合操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Update_TaskQueue_Single_First">
+            <summary>
+            任务队列：Update_TaskQueue_Single_First，操作器{"修改"}，单体操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Update_TaskQueue_Single_Second">
+            <summary>
+            任务队列：Update_TaskQueue_Single_Second，操作器{"修改"}，单体操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Update_TaskQueue_IEnumerable_First">
+            <summary>
+            任务队列：Update_TaskQueue_IEnumerable_First，操作器{"修改"}，集合操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Update_TaskQueue_IEnumerable_Second">
+            <summary>
+            任务队列：Update_TaskQueue_IEnumerable_Second，操作器{"修改"}，集合操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Select_TaskQueue_Single_First">
+            <summary>
+            任务队列：Select_TaskQueue_Single_First，操作器{"查询"}，单体操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Select_TaskQueue_Single_Second">
+            <summary>
+            任务队列：Select_TaskQueue_Single_Second，操作器{"查询"}，单体操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Select_TaskQueue_IEnumerable_First">
+            <summary>
+            任务队列：Select_TaskQueue_IEnumerable_First，操作器{"查询"}，集合操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Select_TaskQueue_IEnumerable_Second">
+            <summary>
+            任务队列：Select_TaskQueue_IEnumerable_Second，操作器{"查询"}，集合操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Delete_TaskQueue_Conditions_First">
+            <summary>
+            任务队列：Delete_TaskQueue_Conditions_First，操作器{"删除"}，条件操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Delete_TaskQueue_Conditions_Second">
+            <summary>
+            任务队列：Delete_TaskQueue_Conditions_Second，操作器{"删除"}，条件操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Update_TaskQueue_Conditions_First">
+            <summary>
+            任务队列：Update_TaskQueue_Conditions_First，操作器{"修改"}，条件操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Update_TaskQueue_Conditions_Second">
+            <summary>
+            任务队列：Update_TaskQueue_Conditions_Second，操作器{"修改"}，条件操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Select_TaskQueue_Conditions_First">
+            <summary>
+            任务队列：Select_TaskQueue_Conditions_First，操作器{"查询"}，条件操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Select_TaskQueue_Conditions_Second">
+            <summary>
+            任务队列：Select_TaskQueue_Conditions_Second，操作器{"查询"}，条件操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Select_TaskQueue_PageConditions_First">
+            <summary>
+            任务队列：Select_TaskQueue_Conditions_First，操作器{"分页查询"}，条件操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Select_TaskQueue_PageConditions_Second">
+            <summary>
+            任务队列：Select_TaskQueue_Conditions_Second，操作器{"分页查询"}，条件操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Select_TaskQueue_CountConditions_First">
+            <summary>
+            任务队列：Select_TaskQueue_Conditions_First，操作器{"数量查询"}，条件操作，异步队列
+            </summary>
+        </member>
+        <member name="P:FreeSqlHostingUtils.GenericsContainer`1.Select_TaskQueue_CountConditions_Second">
+            <summary>
+            任务队列：Select_TaskQueue_Conditions_Second，操作器{"分页查询"}，条件操作，异步队列
+            </summary>
+        </member>
+    </members>
+</doc>

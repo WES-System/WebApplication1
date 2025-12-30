@@ -1,0 +1,880 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ShippingMode.Server.Models</name>
+    </assembly>
+    <members>
+        <member name="P:ShippingMode.Server.Models.CancelRequest.robotTaskCode">
+            <summary>
+            任务编号
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.CancelRequest.cancelType">
+            <summary>
+            任务取消类型
+            </summary>
+        </member>
+        <member name="T:ShippingMode.Server.Models.GeneralRequest">
+            <summary>
+            常规请求
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.GeneralRequest.Interviewer">
+            <summary>
+            访问者
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.GeneralRequest.WireTokens">
+            <summary>
+            工作令牌
+            </summary>
+        </member>
+        <member name="T:ShippingMode.Server.Models.GeneralRequestBase">
+            <summary>
+            常规请求基础
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.GeneralRequestBase.MessageID">
+            <summary>
+            通讯流水号
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.GeneralRequestBase.Message">
+            <summary>
+            请求附带消息
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.GeneralRequestBase.ReSend">
+            <summary>
+            重发标识
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.GeneralRequestBase.Accessor">
+            <summary>
+            访问者
+            </summary>
+        </member>
+        <member name="T:ShippingMode.Server.Models.GeneralResponse">
+            <summary>
+            常规响应
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.GeneralResponse.Interviewer">
+            <summary>
+            访问者
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.GeneralResponse.WireTokens">
+            <summary>
+            工作令牌
+            </summary>
+        </member>
+        <member name="T:ShippingMode.Server.Models.GeneralResponseBase">
+            <summary>
+            常规响应基础
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.GeneralResponseBase.MessageID">
+            <summary>
+            通讯流水号
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.GeneralResponseBase.Message">
+            <summary>
+            响应附带信息
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.GeneralResponseBase.Result">
+            <summary>
+            响应结果
+            </summary>
+        </member>
+        <member name="F:ShippingMode.Server.Models.ResultEnum.Error">
+            <summary>
+            错误警告
+            </summary>
+        </member>
+        <member name="F:ShippingMode.Server.Models.ResultEnum.Yes">
+            <summary>
+            结果允许
+            </summary>
+        </member>
+        <member name="F:ShippingMode.Server.Models.ResultEnum.No">
+            <summary>
+            结果反对
+            </summary>
+        </member>
+        <member name="F:ShippingMode.Server.Models.ResultEnum.Wait">
+            <summary>
+            等待重发
+            </summary>
+        </member>
+        <member name="F:ShippingMode.Server.Models.ResultEnum.Ok">
+            <summary>
+            状态正常
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.PushShippingDataLmsRequest.DN">
+            <summary>
+            出货单
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.PushShippingDataLmsRequest.SNList">
+            <summary>
+            SN集合
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.PushShippingDataLmsRequest.OverPackFlag">
+            <summary>
+            装箱标识
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.PushShippingDataLmsRequest.OverPackPN">
+            <summary>
+            外箱料号
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.PushShippingDataLmsRequest.PackingListFlag">
+            <summary>
+            打包单据标识
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.PushShippingDataLmsRequest.PODFlag">
+            <summary>
+            POD标识
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.PushShippingDataLmsRequest.Forwarder">
+            <summary>
+            特殊标记
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.PushShippingDataLmsRequest.Lily9SFlag">
+            <summary>
+            特殊标记
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.QueryRequest.robotTaskCode">
+            <summary>
+            任务编号
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.QueryResponse.message">
+            <summary>
+            消息内容
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.QueryResponse.data">
+            <summary>
+            响应数据
+            </summary>
+        </member>
+        <member name="T:ShippingMode.Server.Models.QueryResponseData">
+            <summary>
+            RCS2000响应数据 
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.QueryResponseData.robotTaskCode">
+            <summary>
+            任务编号
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.QueryResponseData.taskStatus">
+            <summary>
+            任务状态
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.QueryResponseData.extra">
+            <summary>
+            自定义扩展字段(Json对象)
+            </summary>
+        </member>
+        <member name="T:ShippingMode.Server.Models.TaskRequest">
+            <summary>
+            任务请求类
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.TaskRequest.robotTaskCode">
+            <summary>
+            任务编号
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.TaskRequest.taskType">
+            <summary>
+            任务类型
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.TaskRequest.targetRoute">
+            <summary>
+            目标路点
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.TaskRequest.initPriority">
+            <summary>
+            优先级(越大越高)
+            </summary>
+        </member>
+        <member name="T:ShippingMode.Server.Models.PositionCodePath">
+            <summary>
+            路点信息
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.PositionCodePath.seq">
+            <summary>
+            目标路径序列0
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.PositionCodePath.type">
+            <summary>
+            点位类型
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.PositionCodePath.code">
+            <summary>
+            点位编号
+            </summary>
+        </member>
+        <member name="T:ShippingMode.Server.Models.TaskResponse">
+            <summary>
+            任务响应类
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.TaskResponse.message">
+            <summary>
+            消息内容
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.TaskResponse.data">
+            <summary>
+            响应数据
+            </summary>
+        </member>
+        <member name="T:ShippingMode.Server.Models.ResponseData">
+            <summary>
+            RCS2000响应数据 
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.ResponseData.robotTaskCode">
+            <summary>
+            任务编号
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.ResponseData.extra">
+            <summary>
+            自定义扩展字段(Json对象)
+            </summary>
+        </member>
+        <member name="T:ShippingMode.Server.Models.SystemOperateLog">
+            <summary>
+             操作日志
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.Id">
+            <summary>
+            编号
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.IP">
+            <summary>
+            ip地址
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.ApiLabel">
+            <summary>
+            接口名称
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.ApiMethod">
+            <summary>
+            提交方式
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.ApiPath">
+            <summary>
+            接口地址
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.LogStatus">
+            <summary>
+            状态
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.Params">
+            <summary>
+            操作参数
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.Result">
+            <summary>
+            结果
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.NickName">
+            <summary>
+            昵称
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.Browser">
+            <summary>
+            浏览器
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.Os">
+            <summary>
+            操作系统
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.Device">
+            <summary>
+            设备
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.BrowserInfo">
+            <summary>
+            浏览器信息
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.ElapsedMilliseconds">
+            <summary>
+            耗时（毫秒）
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.DeleteMark">
+            <summary>
+            删除标志
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="P:ShippingMode.Server.Models.SystemOperateLog.ModifyTime">
+            <summary>
+            编辑时间
+            </summary>
+        </member>
+        <member name="T:WESEasySystem.Model.Models.Advertisement">
+            <summary>
+            广告
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Advertisement.ImgUrl">
+            <summary>
+            广告图片
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Advertisement.Url">
+            <summary>
+            广告链接
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Advertisement.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="T:WESEasySystem.Model.Models.AGVModel">
+            <summary>
+            AGV模型
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.Line">
+            <summary> 
+            线体 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.IsRun">
+            <summary> 
+            启用标识 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.RunCompletion">
+            <summary> 
+            运行状态 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.TaskType">
+            <summary> 
+            任务类型 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.TargetRoute">
+            <summary> 
+            目标路点 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.SceneType">
+            <summary> 
+            AGV场景 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.PositionCodePaths">
+            <summary> 
+            路径点集合 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.RobotTaskCode">
+            <summary> 
+            任务编号 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.IntervalTime">
+            <summary> 
+            时间间隔 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.AGVTaskName">
+            <summary> 
+            任务名称 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.InitPriority">
+            <summary> 
+            优先级(越大越高) 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVModel.UpdateTime">
+            <summary>
+            更新时间
+            </summary>
+        </member>
+        <member name="T:WESEasySystem.Model.Models.AGVRunTask">
+            <summary>
+            AGV运行任务
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVRunTask.Line">
+            <summary> 
+            线体 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVRunTask.IsRun">
+            <summary> 
+            启用标识 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVRunTask.RunCompletion">
+            <summary> 
+            运行状态 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVRunTask.TaskType">
+            <summary> 
+            任务类型 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVRunTask.SceneType">
+            <summary> 
+            AGV场景 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVRunTask.RobotTaskCode">
+            <summary> 
+            任务编号 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVRunTask.IntervalTime">
+            <summary> 
+            时间间隔 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVRunTask.AGVTaskName">
+            <summary> 
+            任务名称 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVRunTask.InitPriority">
+            <summary> 
+            优先级(越大越高) 
+            </summary> 
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVRunTask.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.AGVRunTask.UpdateTime">
+            <summary>
+            更新时间
+            </summary>
+        </member>
+        <member name="T:WESEasySystem.Model.Models.Article">
+            <summary>
+            文章
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Article.Title">
+            <summary>
+            标题
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Article.Cover">
+            <summary>
+            封面
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Article.Content">
+            <summary>
+            内容
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Article.Tag">
+            <summary>
+            类别
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Article.Traffic">
+            <summary>
+            访问量
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Article.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Article.CreateUserId">
+            <summary>
+            创建用户
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Article.CreateUser">
+            <summary>
+            创建用户
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Article.CollectionArticles">
+            <summary>
+            收藏文章的用户
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Article.ArticleComments">
+            <summary>
+            文章评论
+            </summary>
+        </member>
+        <member name="T:WESEasySystem.Model.Models.ArticleComment">
+            <summary>
+            文章评论
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.ArticleComment.Content">
+            <summary>
+            内容
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.ArticleComment.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.ArticleComment.CreateUserId">
+            <summary>
+            创建用户
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.ArticleComment.CreateUser">
+            <summary>
+            创建用户
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.ArticleComment.ArticleId">
+            <summary>
+            文章Id
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.ArticleComment.Article">
+            <summary>
+            文章信息
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.RootTkey.EntityTKeyDto`1.Id">
+            <summary>
+            ID
+            泛型主键Tkey
+            </summary>
+        </member>
+        <member name="T:WESEasySystem.Model.Models.PositionCodePath">
+            <summary>
+            路径点信息
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.PositionCodePath.seq">
+            <summary>
+            目标路径序列
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.PositionCodePath.type">
+            <summary>
+            点位类型
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.PositionCodePath.code">
+            <summary>
+            点位编号
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.PositionCodePath.LineCategory">
+            <summary>
+            线体类别
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.PositionCodePath.AGVModelId">
+            <summary>
+            AGV模型ID
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.PositionCodePath.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.PositionCodePath.UpdateTime">
+            <summary>
+            更新时间
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.PositionCodePath.AGVModel">
+            <summary>
+            AGV模型信息
+            </summary>
+        </member>
+        <member name="T:WESEasySystem.Model.Models.Question">
+            <summary>
+            问答
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Question.Title">
+            <summary>
+            标题
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Question.Content">
+            <summary>
+            内容
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Question.Tag">
+            <summary>
+            类别
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Question.Traffic">
+            <summary>
+            访问量
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Question.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Question.CreateUserId">
+            <summary>
+            创建用户
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Question.CreateUser">
+            <summary>
+            创建用户
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.Question.QuestionComments">
+            <summary>
+            问答评论
+            </summary>
+        </member>
+        <member name="T:WESEasySystem.Model.Models.QuestionComment">
+            <summary>
+            问答评论
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.QuestionComment.Content">
+            <summary>
+            内容
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.QuestionComment.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.QuestionComment.IsAdoption">
+            <summary>
+            是否采纳
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.QuestionComment.CreateUserId">
+            <summary>
+            创建用户
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.QuestionComment.CreateUser">
+            <summary>
+            创建用户
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.QuestionComment.QuestionId">
+            <summary>
+            问答Id
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.QuestionComment.Question">
+            <summary>
+            问答信息
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.RootEntityTkey`1.Id">
+            <summary>
+            ID
+            泛型主键Tkey
+            </summary>
+        </member>
+        <member name="T:WESEasySystem.Model.Models.UserCollectionArticle">
+            <summary>
+            用户文章收藏表
+            </summary>
+        </member>
+        <member name="T:WESEasySystem.Model.Models.UserInfo">
+            <summary>
+            用户表
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.UserInfo.UserName">
+            <summary>
+            用户名
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.UserInfo.LoginName">
+            <summary>
+            登录账号
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.UserInfo.LoginPassWord">
+            <summary>
+            登录密码
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.UserInfo.Phone">
+            <summary>
+            手机号
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.UserInfo.Introduction">
+            <summary>
+            个人介绍
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.UserInfo.Email">
+            <summary>
+            邮箱
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.UserInfo.HeadPortrait">
+            <summary>
+            头像
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.Models.UserInfo.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="T:WESEasySystem.Model.CompletionEnum">
+            <summary>
+            任务进度
+            </summary>
+        </member>
+        <member name="F:WESEasySystem.Model.CompletionEnum.Unhandled">
+            <summary>
+            未开始
+            </summary>
+        </member>
+        <member name="F:WESEasySystem.Model.CompletionEnum.Processing">
+            <summary>
+            进行中
+            </summary>
+        </member>
+        <member name="F:WESEasySystem.Model.CompletionEnum.URRight">
+            <summary>
+            右相机
+            </summary>
+        </member>
+        <member name="F:WESEasySystem.Model.CompletionEnum.URLeft">
+            <summary>
+            左相机
+            </summary>
+        </member>
+        <member name="F:WESEasySystem.Model.CompletionEnum.URProduct">
+            <summary>
+            插线完成
+            </summary>
+        </member>
+        <member name="F:WESEasySystem.Model.CompletionEnum.Completed">
+            <summary>
+            流程完成
+            </summary>
+        </member>
+        <member name="F:WESEasySystem.Model.CompletionEnum.Cancel">
+            <summary>
+            流程取消
+            </summary>
+        </member>
+        <member name="F:WESEasySystem.Model.CompletionEnum.Error">
+            <summary>
+            错误
+            </summary>
+        </member>
+        <member name="F:WESEasySystem.Model.CompletionEnum.Trigger">
+            <summary>
+            触发
+            </summary>
+        </member>
+        <member name="F:WESEasySystem.Model.CompletionEnum.Stacking">
+            <summary>
+            码垛
+            </summary>
+        </member>
+        <member name="F:WESEasySystem.Model.CompletionEnum.Executing">
+            <summary>
+            执行中
+            </summary>
+        </member>
+        <member name="F:WESEasySystem.Model.CompletionEnum.Waiting">
+            <summary>
+            等待中
+            </summary>
+        </member>
+        <member name="T:WESEasySystem.Model.WeatherForecast">
+            <summary>
+            天气预报
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.WeatherForecast.Date">
+            <summary>
+            时间
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.WeatherForecast.TemperatureC">
+            <summary>
+            摄氏温度
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.WeatherForecast.TemperatureF">
+            <summary>
+            华氏温度
+            </summary>
+        </member>
+        <member name="P:WESEasySystem.Model.WeatherForecast.Summary">
+            <summary>
+            摘要
+            </summary>
+        </member>
+    </members>
+</doc>

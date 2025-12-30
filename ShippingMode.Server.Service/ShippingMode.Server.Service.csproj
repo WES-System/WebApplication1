@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net5.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ShippingMode.Server.IConfiguration\ShippingMode.Server.IConfiguration.csproj" />
+    <ProjectReference Include="..\ShippingMode.Server.IService\ShippingMode.Server.IService.csproj" />
+  </ItemGroup>
+
+</Project>

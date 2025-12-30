@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net5.0</TargetFramework>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <WarningsAsErrors>;NU1605</WarningsAsErrors>
+    <NoWarn>1701;1702;1591</NoWarn>
+    <DocumentationFile>..\ShippingMode.Server.Models\ShippingMode.Server.Models.xml</DocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+	<PackageReference Include="FreeSql" Version="3.2.833" />
+	<PackageReference Include="FreeSql.DbContext" Version="3.2.833" />
+	<PackageReference Include="FreeSql.Provider.PostgreSQL" Version="3.2.833" />
+	<PackageReference Include="FreeSql.Repository" Version="3.2.833" />
+  </ItemGroup>
+
+</Project>
